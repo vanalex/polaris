@@ -151,6 +151,5 @@ lakehouse:
 
 ## Next
 
-Chapter 2, **Understanding Polaris**, looks inside Polaris: realms, catalogs, the metastore,
-and how credential vending works. It isn't published yet. Until it is, go back to the
-[Polaris 101 overview](/guides/polaris-101/) and try the Quickstart exercise.
+[Chapter 2: Understanding Polaris](/guides/polaris-101/02-understanding-polaris/) looks inside
+Polaris: realms, catalogs, the metastore, and how credential vending works.
