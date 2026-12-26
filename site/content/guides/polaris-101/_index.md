@@ -99,9 +99,9 @@ params:
 
 ## What you'll build
 
-The planned hands-on chapters will share a local Docker Compose environment. Each chapter
-will begin by checking that the environment is running so you can pick up where you left off.
-For the exercise available today, use the Quickstart setup described in [Try it now](#try-it-now).
+The hands-on chapters share a local Docker Compose environment, which you start in
+[Chapter 3](/guides/polaris-101/03-getting-started/). It keeps your work between chapters, so you
+can stop and pick up where you left off.
 
 {{< learning-path/environment >}}
 
@@ -114,7 +114,7 @@ Hands-on chapters follow the same structure, so you always know where you are:
 3. **Under the hood:** what Polaris stored, and which REST calls were made.
 4. **Checkpoint:** a quick check that confirms the exercise worked.
 
-The project's CI will run the commands in the hands-on chapters to help keep them in sync with
+The project's CI runs the commands in the hands-on chapters to help keep them in sync with
 Polaris.
 
 ## Before you start

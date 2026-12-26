@@ -207,6 +207,5 @@ but only if the table hasn't changed in the meantime. This is the atomic step fr
 
 ## Next
 
-Chapter 3, **Getting started**, starts the local environment, so you can see these parts running.
-It isn't published yet. Until it is, go back to the
-[Polaris 101 overview](/guides/polaris-101/) and try the Quickstart exercise.
+[Chapter 3: Getting started](/guides/polaris-101/03-getting-started/) starts the local environment,
+so you can see these parts running.
